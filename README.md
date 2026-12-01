@@ -74,7 +74,7 @@ kairo/
 └── file_sturcture.md # Detailed planned/current file structure
 ```
 
-## Getting 
+## Getting Started 
 
 ### Prerequisites
 
