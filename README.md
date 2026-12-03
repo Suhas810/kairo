@@ -2,7 +2,7 @@
 
 **An AI software-engineering agent designed to take development tasks from planning to tested changes.**
 
-Kairo is a full developer automation platform built for the NVIDIA Hackathon: understand a task, plan the work, inspect a repository, generate changes, run tests in an isolated environment, and use test failures to guide bounded debugging and repair.
+Kairo is a developer automation platform built for the NVIDIA Hackathon: understand a task, plan the work, inspect a repository, generate changes, run tests in an isolated environment, and use test failures to guide bounded debugging and repair.
 
 ## What Kairo aims to do
 
